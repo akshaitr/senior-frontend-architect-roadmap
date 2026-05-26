@@ -1,12 +1,4 @@
-# Senior Frontend Architect Roadmap — Deep Concepts
-
-A senior-level reference covering the transition from "I can build features" to "I can architect a system from scratch." Organized around four phases, each going deep into the mental models, decision frameworks, and mechanics that separate senior engineers from architects.
-
-Written for engineers who already have 7+ years of React/JS experience and want the framework to make decisions they've only inherited until now.
-
----
-
-## Table of Contents
+# Table of Contents
 
 **Phase 1 — Architectural thinking** *(~3 weeks)*
 1. [The Boundary Mindset](#1-the-boundary-mindset)
@@ -30,7 +22,7 @@ Written for engineers who already have 7+ years of React/JS experience and want 
 
 ---
 
-## The Mental Reframe
+# The Mental Reframe
 
 Before any topic, the core reframe that drives the entire roadmap:
 
@@ -51,7 +43,7 @@ Everything below is about cultivating the right-hand column.
 
 ---
 
-## Phase 1 — Architectural Thinking
+# Phase 1 — Architectural Thinking
 
 > Before you learn new tools, you need the mental models architects use to make decisions.
 
@@ -509,7 +501,7 @@ If you're at a company with microservices, advocate for a BFF. It's where most o
 
 ---
 
-## Phase 2 — Performance & Quality Engineering
+# Phase 2 — Performance & Quality Engineering
 
 > Architects don't just make things work — they make things work well. This phase builds the skills that separate "it runs" from "it scales."
 
@@ -743,7 +735,7 @@ Set up alerts on error rate spikes, P95 latency increases, conversion funnel dro
 
 ---
 
-## Phase 3 — System Design & Tech Decisions
+# Phase 3 — System Design & Tech Decisions
 
 > This is where it clicks. You'll practice the actual skill of "someone gives me requirements, I design the system."
 
@@ -1017,7 +1009,7 @@ The design system's reputation is built on stability. Breaking changes that surp
 
 ---
 
-## Phase 4 — Build to Prove It
+# Phase 4 — Build to Prove It
 
 > Theory without practice is just trivia. You'll architect and build a non-trivial app from zero — making every decision yourself, defending each choice.
 
@@ -1134,7 +1126,7 @@ The repo is the artifact that survives. A working app, ADRs, a thoughtful README
 
 ---
 
-## How to Use This Roadmap
+# How to Use This Roadmap
 
 A few notes on actually working through this:
 
@@ -1150,7 +1142,7 @@ A few notes on actually working through this:
 
 ---
 
-## Cross-References to Other Notes in This Repo
+# Cross-References to Other Notes in This Repo
 
 This roadmap complements the other deep-dive notes:
 
@@ -1163,7 +1155,7 @@ When working through Phase 2's rendering performance, read `react-performance.md
 
 ---
 
-## Further Reading
+# Further Reading
 
 **Foundational:**
 - *A Philosophy of Software Design* — John Ousterhout. On information hiding, complexity, and deep modules. The single most important book for architectural thinking.
