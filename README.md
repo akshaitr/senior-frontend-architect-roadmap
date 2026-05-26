@@ -1,23 +1,27 @@
 # Table of Contents
 
-**Phase 1 — Architectural thinking** *(~3 weeks)*
+**Phase 1 — Architectural thinking**
+
 1. [The Boundary Mindset](#1-the-boundary-mindset)
 2. [Component Architecture Patterns](#2-component-architecture-patterns)
 3. [State Architecture](#3-state-architecture)
 4. [Project Structure & Module Boundaries](#4-project-structure--module-boundaries)
 5. [API Contract Design](#5-api-contract-design)
 
-**Phase 2 — Performance & quality engineering** *(~3 weeks)*
+**Phase 2 — Performance & quality engineering**
+
 6. [Rendering Performance](#6-rendering-performance)
 7. [Testing Strategy](#7-testing-strategy)
 8. [Error Handling & Resilience](#8-error-handling--resilience)
 
-**Phase 3 — System design & tech decisions** *(~3 weeks)*
+**Phase 3 — System design & tech decisions**
+
 9. [The Frontend System Design Method](#9-the-frontend-system-design-method)
 10. [Tech Stack Decisions](#10-tech-stack-decisions)
 11. [Design System Architecture](#11-design-system-architecture)
 
-**Phase 4 — Build to prove it** *(~4 weeks)*
+**Phase 4 — Build to prove it**
+
 12. [The Full-Stack Build Project](#12-the-full-stack-build-project)
 
 ---
